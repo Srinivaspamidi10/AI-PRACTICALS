@@ -33,7 +33,7 @@ A collection of 12 Artificial Intelligence lab practicals implemented using Pyth
 1. Clone this repository:
 
    ```sh
-   git clone https://github.com/ganeshkumaranala-agk/AI-PRACTICALS.git
+   git clone https://github.com/Srinivaspamidi10/AI-PRACTICALS.git
    cd AI-PRACTICALS
    ```
 
@@ -110,7 +110,7 @@ AI-PRACTICALS/
 
 ## 👨‍💻 Author
 
-**ANALA GANESH KUMAR**
+**PAMIDI SRINIVAS**
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
