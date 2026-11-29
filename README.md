@@ -24,6 +24,7 @@ A collection of 12 Artificial Intelligence lab practicals implemented using Pyth
 - Python
 - Scikit-learn
 - NumPy
+- pandas
 - Artificial Intelligence
 - Machine Learning
 
@@ -31,33 +32,29 @@ A collection of 12 Artificial Intelligence lab practicals implemented using Pyth
 
 1. Clone this repository:
 
-   ```bash
-   git clone https://github.com/your-username/Artificial-Intelligence-Practicals.git
+   ```sh
+   git clone https://github.com/ganeshkumaranala-agk/AI-PRACTICALS.git
+   cd AI-PRACTICALS
    ```
 
-2. Open the project folder:
+2. Install the libraries used by the machine-learning practicals:
 
-   ```bash
-   cd Artificial-Intelligence-Practicals
+   ```sh
+   python -m pip install numpy pandas scikit-learn
    ```
 
-3. Install the required libraries:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
+   Practicals that use only Python's standard library do not need these packages.
 
 ## ▶️ How to Run
 
-1. Open the required practical folder.
-2. Open the Python file.
-3. Run the program using Python:
+Run a practical from the repository root. For example:
 
-   ```bash
-   python code.py
-   ```
+```sh
+python "pratical 01/Goal-Based Agent.py"
+python "pratical 02/code.py"
+```
 
-4. Check the output in the terminal.
+For practicals 02–12, replace `02` with the desired two-digit practical number.
 
 ## 📁 Repository Structure
 
@@ -113,7 +110,7 @@ AI-PRACTICALS/
 
 ## 👨‍💻 Author
 
-**Lokesh Naga Sai Tungala**
+**ANALA GANESH KUMAR**
 
 B.Tech – Computer Science and Engineering (AI & ML)
 
