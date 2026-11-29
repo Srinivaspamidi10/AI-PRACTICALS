@@ -62,24 +62,44 @@ A collection of 12 Artificial Intelligence lab practicals implemented using Pyth
 ## 📁 Repository Structure
 
 ```text
-Artificial-Intelligence-Practicals/
-│
+AI-PRACTICALS/
 ├── README.md
-├── requirements.txt
-│
-├── Practical-01/
-├── Practical-02/
-├── Practical-03/
-├── Practical-04/
-├── Practical-05/
-├── Practical-06/
-├── Practical-07/
-├── Practical-08/
-├── Practical-09/
-├── Practical-10/
-├── Practical-11/
-├── Practical-12/
-
+├── pratical 01/
+│   ├── Goal-Based Agent.py
+│   └── output.txt
+├── pratical 02/
+│   ├── code.py
+│   └── output.txt
+├── pratical 03/
+│   ├── code.py
+│   └── output.txt
+├── pratical 04/
+│   ├── code.py
+│   └── output.txt
+├── pratical 05/
+│   ├── code.py
+│   └── output.txt
+├── pratical 06/
+│   ├── code.py
+│   └── output.txt
+├── pratical 07/
+│   ├── code.py
+│   └── output.txt
+├── pratical 08/
+│   ├── code.py
+│   └── output.txt
+├── pratical 09/
+│   ├── code.py
+│   └── output.txt
+├── pratical 10/
+│   ├── code.py
+│   └── output.txt
+├── pratical 11/
+│   ├── code.py
+│   └── output.txt
+└── pratical 12/
+    ├── code.py
+    └── output.txt
 ```
 
 ## 🎯 Learning Objectives
